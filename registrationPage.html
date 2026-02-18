@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account</title>
+  <link rel="stylesheet" href="css/registrationPage-style.css">
+  <link rel="stylesheet" href="css/footer.css">
+</head>
+<body>
+
+<div class="form-container">
+  <div class="login-box">
+<!--    <a href="index.html" class="home-link">← Home</a>-->
+    <h2>Register</h2>
+    <p id="form-message" class="form-message" hidden></p>
+    <form action="/register" method="post">
+      <div class="user-box">
+        <input type="email" name="email" required>
+        <label>Email address</label>
+      </div>
+
+      <div class="user-box">
+        <input type="password" name="password" minlength="6" required>
+        <label>Set password</label>
+      </div>
+
+      <div class="user-box">
+        <select name="title" required>
+          <option value="" disabled selected hidden>Choose title</option>
+          <option value="mr">Mr</option>
+          <option value="mrs">Mrs</option>
+          <option value="ms">Ms</option>
+          <option value="miss">Miss</option>
+        </select>
+        <label>Title</label>
+      </div>
+
+      <div class="user-box">
+        <input type="text" name="first_name" required>
+        <label>First name</label>
+      </div>
+
+      <div class="user-box">
+        <input type="text" name="last_name" required>
+        <label>Last name</label>
+      </div>
+
+      <div class="user-box">
+        <input type="tel" name="phone" required>
+        <label>Phone number</label>
+      </div>
+
+      <div class="user-box">
+        <input type="text" name="address" required>
+        <label>Address</label>
+      </div>
+
+      <div class="checkbox-section">
+        <label><input type="checkbox" name="email_opt_in" checked> Yes, sign me up for emails</label><br>
+        <label><input type="checkbox" name="brands_opt_in" checked> Hear from selected brands</label>
+      </div>
+
+      <div class="button-group">
+        <button type="submit" class="btn">Create Account</button>
+        <a  href="login-page.html" class="btn">Login</a>
+      </div>
+    </form>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <h4>Here to help</h4>
+      <ul>
+        <li><a href="#">Help & FAQs</a></li>
+        <li><a href="#">Delivery info</a></li>
+        <li><a href="#">Privacy & Cookies Policy</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>About Tesco</h4>
+      <ul>
+        <li><a href="#">Tesco PLC</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Contact us</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Useful links</h4>
+      <ul>
+        <li><a href="#">Product recall</a></li>
+        <li><a href="#">Store locator</a></li>
+        <li><a href="#">Help</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>More from Tesco</h4>
+      <ul>
+        <li><a href="#">Groceries</a></li>
+        <li><a href="#">Clubcard</a></li>
+        <li><a href="#">Tesco Mobile</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="copyright">© Tesco.com 2025 All rights reserved</p>
+</footer>
+
+
+<script>
+  (function () {
+    const params = new URLSearchParams(window.location.search);
+    const error = params.get("error");
+    const messageEl = document.getElementById("form-message");
+    const messages = {
+      missing: "Please fill all required fields.",
+      weak: "Password must be at least 6 characters.",
+      exists: "Account already exists with this email."
+    };
+    if (error && messages[error]) {
+      messageEl.textContent = messages[error];
+      messageEl.hidden = false;
+    }
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,134 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #1e2a47, #2e3d5c);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.form-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 450px;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 0 25px rgba(0, 255, 255, 0.2);
+    text-align: center;
+    position: relative;
+}
+
+.home-link {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    color: #00e5ff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+h2 {
+    margin-bottom: 30px;
+    color: #00e5ff;
+    letter-spacing: 1px;
+}
+
+.form-message {
+    margin: 0 0 20px;
+    color: #ffd166;
+    font-size: 14px;
+}
+
+.user-box {
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.user-box input,
+.user-box select {
+    width: 100%;
+    padding: 10px;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid #00e5ff;
+    color: #fff;
+    font-size: 16px;
+    outline: none;
+}
+
+.user-box select {
+    appearance: none;
+    cursor: pointer;
+}
+
+/* Dropdown option color */
+.user-box select option {
+    background-color: #1e2a47;
+    color: #00e5ff;
+}
+
+.user-box label {
+    position: absolute;
+    top: -18px;
+    left: 0;
+    font-size: 14px;
+    color: #00e5ff;
+}
+
+.checkbox-section {
+    text-align: left;
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: #00e5ff;
+}
+
+.checkbox-section input {
+    margin-right: 8px;
+    accent-color: #00e5ff;
+}
+
+.button-group {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.btn {
+    flex: 1;
+    background: transparent;
+    border: 2px solid #00e5ff;
+    color: #00e5ff;
+    padding: 12px;
+    font-size: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+}
+
+.btn:hover {
+    background: #00e5ff;
+    color: #1e2a47;
+}
+
+footer {
+    background-color: #00e5ff;
+    color: #1e2a47;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    margin-top: auto; /* Footer always bottom */
+}

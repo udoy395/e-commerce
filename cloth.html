@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>F&F - Fashion</title>
+  <link rel="stylesheet" th:href="@{/css/cloth.css}">
+  <link rel="stylesheet" th:href="@{/css/footer.css}">
+
+</head>
+<body>
+
+<!-- Header -->
+<header class="header">
+  <div class="logo">TESCO F&F</div>
+  <nav class="nav">
+    <a href="#">Groceries</a>
+    <a href="#">My Favourites</a>
+    <a href="#">Special Offers</a>
+    <a href="#">Store Locator</a>
+    <a href="#">Help</a>
+  </nav>
+  <div class="buttons">
+    <button class="btn login">Login</button>
+    <button class="btn signup">Sign Up</button>
+  </div>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+  <img src="/images/D.avif"  alt="Abbey Clancy" class="hero-img">
+  <div class="hero-text">
+    <h1>The Abbey Clancy party edit</h1>
+    <p>Get ready to steal the show with this season’s statement pieces.</p>
+  </div>
+</section>
+
+<!-- Shop by Category -->
+<section class="category">
+  <h2>Shop by category</h2>
+  <div class="category-container">
+    <!-- Static mock data (no backend) -->
+    <div class="category-card">
+      <img src="/images/d-4.avif" alt="Women">
+      <p>Women</p>
+    </div>
+    <div class="category-card">
+      <img src="/images/dd-56.avif" alt="Men">
+      <p>Men</p>
+    </div>
+    <div class="category-card">
+      <img src="/images/dd-44.avif"alt="Kids">
+      <p>Kids</p>
+    </div>
+    <div class="category-card">
+      <img src="/images/d2.avif" alt="Baby">
+      <p>Baby</p>
+    </div>
+    <div class="category-card">
+      <img src="/images/d5.avif" alt="Holiday">
+      <p>Holiday</p>
+    </div>
+  </div>
+</section>
+
+<!-- Trending Now -->
+<section class="trending">
+  <div class="trending-header">
+    <h2>Trending now</h2>
+  </div>
+
+  <div class="trending-container">
+    <button class="arrow left" onclick="scrollLeft()">&#10094;</button>
+
+    <div class="product-scroll" id="scrollable">
+      <div class="product-card">
+        <img src="/images/d-4.avif" alt="Party Wear">
+        <p>Party Wear</p>
+      </div>
+      <div class="product-card">
+        <img src="/images/dn.avif" alt="Winter Fashion">
+        <p>Winter Fashion</p>
+      </div>
+      <div class="product-card">
+        <img src="/images/d-22.avif" alt="Christmas Collection">
+        <p>Christmas Collection</p>
+      </div>
+      <div class="product-card">
+        <img src="/images/dd-23.jpeg" alt="Office Look">
+        <p>Office Look</p>
+      </div>
+      <div class="product-card">
+        <img src="/images/d-4.avif" alt="Casual Style">
+        <p>Casual Style</p>
+      </div>
+      <div class="product-card">
+        <img src="/images/d-4.avif" alt="Party Wear">
+        <p>Party Wear</p>
+      </div>
+      <div class="product-card">
+        <img src="/images/dn.avif" alt="Winter Fashion">
+        <p>Winter Fashion</p>
+      </div>
+      <div class="product-card">
+        <img src="/images/d-22.avif" alt="Christmas Collection">
+        <p>Christmas Collection</p>
+      </div>
+    </div>
+
+    <button class="arrow right" onclick="scrollRight()">&#10095;</button>
+  </div>
+</section>
+<section> <div class="page-container">
+  <!-- Sidebar -->
+<!--  <aside class="sidebar">-->
+<!--    <div class="sidebar-section">-->
+<!--      <h3>Categories</h3>-->
+<!--      <ul>-->
+<!--        <li><a href="#">Women</a></li>-->
+<!--        <li><a href="#">Men</a></li>-->
+<!--        <li><a href="#">Kids</a></li>-->
+<!--        <li><a href="#">Baby & Toddler</a></li>-->
+<!--      </ul>-->
+<!--    </div>-->
+
+<!--    <div class="sidebar-section">-->
+<!--      <h3>Offers</h3>-->
+<!--      <ul>-->
+<!--        <li><a href="#">New In</a></li>-->
+<!--        <li><a href="#">Sale</a></li>-->
+<!--        <li><a href="#">Trending</a></li>-->
+<!--        <li><a href="#">Gift Ideas</a></li>-->
+<!--      </ul>-->
+<!--    </div>-->
+<!--  </aside>-->
+
+  <!-- Main Content -->
+  <div class="content-container">
+    <h2 class="section-title">New In</h2>
+
+    <div class="filter-tabs">
+      <a href="#" class="tab active">Women</a>
+      <a href="#" class="tab">Men</a>
+      <a href="#" class="tab">Kids</a>
+      <a href="#" class="tab">Baby & Toddler</a>
+    </div>
+
+    <div class="utility-controls">
+      <a href="#" class="control-link">Options</a>
+      <button class="control-btn">Filter</button>
+    </div>
+
+
+    <!-- Product Grid -->
+    <div class="product-section">
+      <button class="side-arrow left" id="product-left">&#10094;</button>
+      <div class="product-grid" id="productGrid">
+        <div class="product-card">
+          <span class="badge">New In</span>
+          <a href="#"><img src="images/c-1.avif" alt="Product" class="product-img" /></a>
+          <div class="product-info">
+            <p class="product-brand">F&F</p>
+            <p class="product-name">Ribbed Velvet Padded Bralet Top in Cream</p>
+          </div>
+          <div class="product-footer">
+            <p class="product-price">£36.00</p>
+            <p class="delivery">In-store delivery</p>
+            <a href="#" class="options-btn">Options</a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <span class="badge">New In</span>
+          <a href="#"><img src="images/c-2.avif" alt="Product" class="product-img" /></a>
+          <div class="product-info">
+            <p class="product-brand">F&F</p>
+            <p class="product-name">Satin Mini Dress With Ruffles in Black</p>
+          </div>
+          <div class="product-footer">
+            <p class="product-price">£18.50</p>
+            <p class="delivery">In-store delivery</p>
+            <a href="#" class="options-btn">Options</a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <span class="badge">New In</span>
+          <a href="#"><img src="images/c7.avif" alt="Product" class="product-img" /></a>
+          <div class="product-info">
+            <p class="product-brand">F&F</p>
+            <p class="product-name">Fluffy Ribbed Button Up Cardigan</p>
+          </div>
+          <div class="product-footer">
+            <p class="product-price">From £16.50</p>
+            <p class="delivery">In-store delivery</p>
+            <a href="#" class="options-btn">Options</a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <span class="badge">New In</span>
+          <a href="#"><img src="images/c9.avif" alt="Product" class="product-img" /></a>
+          <div class="product-info">
+            <p class="product-brand">F&F</p>
+            <p class="product-name">Ribbed Detail Slip Top in Burgundy</p>
+          </div>
+          <div class="product-footer">
+            <p class="product-price">£18.00</p>
+            <p class="delivery">In-store delivery</p>
+            <a href="#" class="options-btn">Options</a>
+          </div>
+        </div>
+        <div class="product-card">
+          <span class="badge">New In</span>
+          <a href="#"><img src="images/c-1.avif" alt="Product" class="product-img" /></a>
+          <div class="product-info">
+            <p class="product-brand">F&F</p>
+            <p class="product-name">Ribbed Velvet Padded Bralet Top in Cream</p>
+          </div>
+          <div class="product-footer">
+            <p class="product-price">£36.00</p>
+            <p class="delivery">In-store delivery</p>
+            <a href="#" class="options-btn">Options</a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <span class="badge">New In</span>
+          <a href="#"><img src="images/c-2.avif" alt="Product" class="product-img" /></a>
+          <div class="product-info">
+            <p class="product-brand">F&F</p>
+            <p class="product-name">Satin Mini Dress With Ruffles in Black</p>
+          </div>
+          <div class="product-footer">
+            <p class="product-price">£18.50</p>
+            <p class="delivery">In-store delivery</p>
+            <a href="#" class="options-btn">Options</a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <span class="badge">New In</span>
+          <a href="#"><img src="images/c7.avif" alt="Product" class="product-img" /></a>
+          <div class="product-info">
+            <p class="product-brand">F&F</p>
+            <p class="product-name">Fluffy Ribbed Button Up Cardigan</p>
+          </div>
+          <div class="product-footer">
+            <p class="product-price">From £16.50</p>
+            <p class="delivery">In-store delivery</p>
+            <a href="#" class="options-btn">Options</a>
+          </div>
+        </div>
+      </div>
+      <button class="side-arrow right" id="product-right">&#10095;</button>
+    </div>
+
+
+    <h2 class="section-title">Latest Styles</h2>
+
+    <!-- Style Cards -->
+    <div class="style-section">
+      <button class="side-arrow left" id="style-left">&#10094;</button>
+      <div class="style-cards-container" id="styleCards">
+        <div class="style-card large">
+          <img src="images/cc1.avif" alt="Christmas Gifting" class="style-img" />
+          <div class="style-info">
+            <h3 class="style-title">Christmas Gifting</h3>
+            <p class="style-description">Best gift ideas for every recipient</p>
+            <a href="#" class="style-shop-btn">Shop gift guides</a>
+          </div>
+        </div>
+
+        <div class="style-card large">
+          <img src="images/cc2.avif" alt="Women's New Season" class="style-img" />
+          <div class="style-info">
+            <h3 class="style-title">Women's New Season</h3>
+            <p class="style-description">Minimally styled for your wardrobe</p>
+            <a href="#" class="style-shop-btn">Shop now</a>
+          </div>
+        </div>
+
+        <div class="style-card large">
+          <img src="images/cc7.jpeg" alt="Baby's First Christmas" class="style-img" />
+          <div class="style-info">
+            <h3 class="style-title">Baby's First Christmas</h3>
+            <p class="style-description">Cute and cosy looks for your little one</p>
+            <a href="#" class="style-shop-btn">Shop now</a>
+          </div>
+        </div>
+        <div class="style-card large">
+          <img src="images/cc4.avif" alt="Women's New Season" class="style-img" />
+          <div class="style-info">
+            <h3 class="style-title">Women's New Season</h3>
+            <p class="style-description">Minimally styled for your wardrobe</p>
+            <a href="#" class="style-shop-btn">Shop now</a>
+          </div>
+        </div>
+
+        <div class="style-card large">
+          <img src="images/cc1.avif" alt="Baby's First Christmas" class="style-img" />
+          <div class="style-info">
+            <h3 class="style-title">Baby's First Christmas</h3>
+            <p class="style-description">Cute and cosy looks for your little one</p>
+            <a href="#" class="style-shop-btn">Shop now</a>
+          </div>
+        </div>
+      </div>
+      <button class="side-arrow right" id="style-right">&#10095;</button>
+    </div>
+  </div>
+</div>
+
+</section>
+<footer>
+  <div class="footer-grid">
+    <div>
+      <h4>Here to help</h4>
+      <ul>
+        <li><a href="#">Help & FAQs</a></li>
+        <li><a href="#">Delivery info</a></li>
+        <li><a href="#">Privacy & Cookies Policy</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>About Tesco</h4>
+      <ul>
+        <li><a href="#">Tesco PLC</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Contact us</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Useful links</h4>
+      <ul>
+        <li><a href="#">Product recall</a></li>
+        <li><a href="#">Store locator</a></li>
+        <li><a href="#">Help</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>More from Tesco</h4>
+      <ul>
+        <li><a href="#">Groceries</a></li>
+        <li><a href="#">Clubcard</a></li>
+        <li><a href="#">Tesco Mobile</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="copyright">© Tesco.com 2025 All rights reserved</p>
+</footer>
+<script>
+  const scrollContainer = document.getElementById("scrollable");
+
+  function scrollLeft() {
+    scrollContainer.scrollBy({ left: -300, behavior: 'smooth' });
+  }
+
+  function scrollRight() {
+    scrollContainer.scrollBy({ left: 300, behavior: 'smooth' });
+  }
+</script>
+<script>
+  // Product Scroll
+  const productGrid = document.getElementById("productGrid");
+  document.getElementById("product-left").onclick = () =>
+          productGrid.scrollBy({ left: -300, behavior: 'smooth' });
+  document.getElementById("product-right").onclick = () =>
+          productGrid.scrollBy({ left: 300, behavior: 'smooth' });
+
+
+  // Style Scroll
+  const styleCards = document.getElementById("styleCards");
+  document.getElementById("style-left").onclick = () =>
+          styleCards.scrollBy({ left: -300, behavior: 'smooth' });
+  document.getElementById("style-right").onclick = () =>
+          styleCards.scrollBy({ left: 300, behavior: 'smooth' });
+
+</script>
+
+</body>
+</html>
+<style>
+  body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff;
+  color: #222;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #f8f8f8;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav a {
+  margin: 0 15px;
+  color: #333;
+  text-decoration: none;
+  font-size: 15px;
+}
+.nav a:hover {
+  color: #0078d7;
+}
+
+.buttons .btn {
+  padding: 8px 15px;
+  border: 1px solid #333;
+  background: white;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+.btn:hover {
+  background: #333;
+  color: white;
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  width: 100%;
+  height: 480px;
+  overflow: hidden;
+}
+
+.hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-text {
+  position: absolute;
+  bottom: 40px;
+  left: 60px;
+  color: white;
+  background: rgba(0,0,0,0.3);
+  padding: 20px 25px;
+  border-radius: 10px;
+}
+.hero-text h1 {
+  font-size: 36px;
+}
+.hero-text p {
+  font-size: 18px;
+}
+
+/* Category */
+.category {
+  padding: 40px 60px;
+}
+.category h2 {
+  margin-bottom: 20px;
+}
+.category-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 20px;
+}
+.category-card {
+  text-align: center;
+}
+.category-card img {
+  width: 100%;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+.category-card img:hover {
+  transform: scale(1.05);
+}
+.category-card p {
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+/* Trending */
+.trending {
+  padding: 40px 60px;
+  position: relative;
+}
+.trending-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+.trending-container {
+  position: relative;
+}
+.product-scroll {
+  display: flex;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none; /* Hide scrollbar (Firefox) */
+}
+.product-scroll::-webkit-scrollbar {
+  display: none; /* Hide scrollbar (Chrome) */
+}
+.product-card {
+  flex: 0 0 auto;
+  width: 200px;
+  margin-right: 15px;
+}
+.product-card img {
+  width: 100%;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+.product-card img:hover {
+  transform: scale(1.05);
+}
+.product-card p {
+  text-align: center;
+  margin-top: 8px;
+}
+
+/* Arrows */
+.arrow {
+  position: absolute;
+  top: 40%;
+  background: rgba(255,255,255,0.9);
+  border: none;
+  font-size: 26px;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 50%;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+.left { left: -15px; }
+.right { right: -15px; }
+.arrow:hover {
+  background: #ddd;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    text-align: center;
+  }
+  .nav {
+    margin-top: 10px;
+  }
+  .category-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .hero-text h1 {
+    font-size: 28px;
+  }
+}
+</style>

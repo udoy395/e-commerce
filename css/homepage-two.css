@@ -1,0 +1,206 @@
+body {
+    background-color: #f5f6f8;
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+    margin: 0;
+    color: #333;
+}
+
+/* 🌟 Title Section */
+.celebrate-section h2 {
+    font-weight: 700;
+    color: #1e3a8a;
+    font-size: 2.2rem;
+}
+
+.celebrate-section .subtitle {
+    color: #6c757d;
+    font-size: 1rem;
+    margin-top: 0.5rem;
+}
+
+/* 🏷️ Banner Section */
+/* 🏷️ Banner Section */
+.banner-card {
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #eaeaea;
+}
+
+.banner-card img {
+    width: 100%;
+    height: 260px; /* ✅ Increased height for a bigger look */
+    object-fit: cover; /* Keeps image proportionate */
+    transition: transform 0.4s ease;
+    border-bottom: 1px solid #f1f1f1;
+}
+
+.banner-card:hover img {
+    transform: scale(1.05); /* ✅ Smooth zoom on hover */
+}
+
+.banner-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.banner-content {
+    padding: 1.2rem;
+    text-align: center;
+}
+
+.banner-content h6 {
+    font-weight: 700;
+    color: #1e293b;
+    font-size: 1rem;
+    margin-bottom: 0.4rem;
+}
+
+.shop-link {
+    text-decoration: none;
+    color: #0d6efd;
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.shop-link:hover {
+    text-decoration: underline;
+}
+
+
+/* 🛒 Offer Section */
+.offers-container {
+    position: relative;
+    padding: 2rem 0;
+}
+
+.offers-row {
+    display: flex;
+    gap: 1rem;
+    padding: 0 3rem;
+    scroll-behavior: smooth;
+}
+
+.offer-card {
+    width: 250px;
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid #e5e7eb;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    flex-shrink: 0;
+}
+
+.offer-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.offer-img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    background: #fafafa;
+    padding: 1rem;
+}
+
+.offer-details {
+    padding: 1rem;
+}
+
+.offer-title {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.price-info {
+    margin: 0.5rem 0;
+}
+
+.price-old {
+    text-decoration: line-through;
+    color: #888;
+    font-size: 0.9rem;
+    margin-right: 5px;
+}
+
+.price-new {
+    color: #d90429;
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.offer-valid {
+    font-size: 0.8rem;
+    color: #6c757d;
+}
+
+.btn-add {
+    background-color: #0d6efd;
+    border: none;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+}
+
+.btn-add:hover {
+    background-color: #0b5ed7;
+}
+
+/* ⬅️➡️ Scroll Arrows */
+.scroll-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #ffffff;
+    border-radius: 50%;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    padding: 0.8rem;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+    z-index: 5;
+}
+
+.scroll-arrow:hover {
+    background: #f0f0f0;
+    transform: translateY(-50%) scale(1.1);
+}
+
+.left-arrow { left: 10px; }
+.right-arrow { right: 10px; }
+
+.scroll-arrow i {
+    font-size: 1.2rem;
+    color: #1e3a8a;
+}
+
+.offers-row::-webkit-scrollbar { display: none; }
+
+/* Responsive */
+@media (max-width: 768px) {
+    .offers-row {
+        padding: 0 1rem;
+    }
+
+    .scroll-arrow {
+        display: none;
+    }
+}
+/* 🌟 Offer Section Header */
+.offers-header {
+    text-align: center;
+}
+
+.offers-header h2 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #1e3a8a;
+    margin-bottom: 0.4rem;
+}
+
+.offers-header p {
+    color: #6c757d;
+    font-size: 1rem;
+    margin: 0;
+}

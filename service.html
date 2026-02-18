@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tesco Delivery Saver</title>
+  <link rel="stylesheet" th:href="@{/css/homepage-five.css}">
+</head>
+<body>
+<header class="header">
+  <div class="container">
+    <div class="logo">
+      <h1><span class="tesco">TESCO</span> <span class="sub">Delivery Saver</span></h1>
+    </div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">My Plan</a>
+      <a href="#">FAQs</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-content">
+    <div class="text">
+      <h2>Save £176 on delivery and collection charges*</h2>
+      <p>
+        Get a weekly shop delivered or for faster Click+Collect, sign up to Delivery Saver from £2.49 a month
+        and you won’t have to pay for your slot.
+      </p>
+      <p class="small-text">
+        *Based on one weekly £6 slot fee compared to a 12-month Anytime plan.
+      </p>
+    </div>
+    <div class="image">
+      <img th:src="@{/images/s-1.webp}" alt="Delivery Saver">
+    </div>
+  </div>
+</section>
+
+<section class="plans">
+  <div class="container">
+    <h3>Choose a plan that suits the way you shop</h3>
+    <div class="tabs">
+      <button class="active">6 month plans</button>
+      <button>12 month plans</button>
+    </div>
+
+    <div class="plan-grid">
+      <div class="plan highlight">
+        <span class="tag">Most popular</span>
+        <h4>Anytime</h4>
+        <p class="price">£7.99 <span>/month for 6 months</span></p>
+        <p>Your shopping, how you want it, when you want it.</p>
+        <button>Sign up now</button>
+        <ul>
+          <li>Includes same-day delivery*</li>
+          <li>Home Delivery or Click+Collect</li>
+          <li>Excludes Tesco Whoosh and 3rd party orders</li>
+        </ul>
+      </div>
+
+      <div class="plan">
+        <h4>Off Peak</h4>
+        <p class="price">£4.99 <span>/month for 6 months</span></p>
+        <p>Take advantage of our less busy delivery times.</p>
+        <button>Sign up now</button>
+        <ul>
+          <li>Home Delivery on available slots</li>
+          <li>Cheaper plan for flexible customers</li>
+          <li>Excludes same-day slots</li>
+        </ul>
+      </div>
+
+      <div class="plan">
+        <h4>Click+Collect</h4>
+        <p class="price">£2.49 <span>/month for 6 months</span></p>
+        <p>Your shopping, picked, packed and ready for collection.</p>
+        <button>Sign up now</button>
+        <ul>
+          <li>Includes early collection service</li>
+          <li>Excludes Home Delivery</li>
+          <li>Perfect for nearby store collection</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Benefits Section -->
+<section class="benefits">
+  <h2>Enjoy these Delivery Saver benefits</h2>
+  <div class="benefit-grid">
+    <div class="benefit-card">
+      <img th:src="@{/images/s-2.avif}" alt="Same-day deliveries">
+      <h3>Same-day deliveries</h3>
+      <p>Late-running shop? No problem. Choose from available same-day slots.</p>
+    </div>
+    <div class="benefit-card">
+      <img th:src="@{/images/s-3.avif}" alt="Access to more slots">
+      <h3>Access to more slots</h3>
+      <p>Book up to 4 weeks in advance, and get access to extra Christmas slots.</p>
+    </div>
+    <div class="benefit-card">
+      <img th:src="@{/images/s-4.avif}" alt="Never out of pocket">
+      <h3>Never out of pocket</h3>
+      <p>When your Delivery Saver expires, we’ll give you a coupon for the difference if you didn’t save money.</p>
+    </div>
+    <div class="benefit-card">
+      <img th:src="@{/images/s-5.avif}" alt="Collect when you like">
+      <h3>Collect when you like</h3>
+      <p>Same-day Click+Collect, when it suits you – free on selected plans.</p>
+    </div>
+  </div>
+
+  <p class="link-text">
+    See the full Delivery Saver <a href="#">terms and conditions</a>
+  </p>
+</section>
+
+<!-- FAQ Section -->
+<section class="faq">
+  <h3>Still have questions?</h3>
+  <p>
+    We're trialling live WhatsApp messaging for some members about Delivery Saver account or plan queries.
+    You can send us a message via <a href="#">0800 323 4040</a> (Mon–Fri 8am–8pm, Sat 9am–6pm, Sun 9am–6pm).
+  </p>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <h4>Here to help</h4>
+      <ul>
+        <li><a href="#">Help & FAQs</a></li>
+        <li><a href="#">Delivery info</a></li>
+        <li><a href="#">Privacy & Cookies Policy</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>About Tesco</h4>
+      <ul>
+        <li><a href="#">Tesco PLC</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Contact us</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Useful links</h4>
+      <ul>
+        <li><a href="#">Product recall</a></li>
+        <li><a href="#">Store locator</a></li>
+        <li><a href="#">Help</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>More from Tesco</h4>
+      <ul>
+        <li><a href="#">Groceries</a></li>
+        <li><a href="#">Clubcard</a></li>
+        <li><a href="#">Tesco Mobile</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="copyright">© Tesco.com 2025 All rights reserved</p>
+</footer>
+
+</body>
+</html>

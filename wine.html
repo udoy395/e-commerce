@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/html">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <link rel="stylesheet" href="css/wine.css"/>
+    <link rel="stylesheet" href="css/w-menu-enhanced.css"/>
+    <link rel="stylesheet" href="css/w-style.css"/>
+    <link rel="stylesheet" href="css/footer.css"/>
+    <link
+            href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&display=swap"
+            rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" href="images/logo.png"/>
+    <title>Wine House</title>
+</head>
+<body>
+<section>
+    <div class="container">
+        <div class="navbar">
+            <a href="#" class="logo-link">
+                <img src="images/logo.png" alt="Logo" class="logo"/>
+            </a>
+
+            <a href="#" class="menu">
+                <div class="menu-line menu-line-1"></div>
+                <div class="menu-line menu-line-2"></div>
+                <div class="menu-line menu-line-3"></div>
+            </a>
+
+            <nav class="nav-list">
+                <a href="home-page.html" class="nav-link">Home</a>
+                <a href="#" class="nav-link">Vineyards</a>
+                <a href="#" class="nav-link">Grapes</a>
+                <a href="#" class="nav-link">Wine</a>
+                <a href="#" class="nav-link">Contact</a>
+            </nav>
+        </div>
+
+        <button class="page-btn left-btn">
+            <img src="images/arrow.png"/>
+        </button>
+        <button class="page-btn right-btn">
+            <img src="images/arrow.png"/>
+        </button>
+
+        <div class="progress-wrapper">
+            <div class="progress">
+                <h2>1/5</h2>
+            </div>
+            <div class="circle-wrapper">
+                <div class="circle circle-1"></div>
+                <div class="circle circle-2"></div>
+                <div class="circle circle-3"></div>
+                <div class="circle circle-4"></div>
+                <div class="circle circle-5"></div>
+            </div>
+        </div>
+
+        <div class="wrapper">
+            <section class="section-1">
+                <div class="section-wrapper section-1-wrapper">
+                    <div class="section-1-heading-wrapper">
+                        <h1 class="section-1-heading">The best wines around the world</h1>
+                    </div>
+                </div>
+            </section>
+            <section class="section-2">
+                <div class="section-wrapper section-2-wrapper">
+                    <div class="sale">
+                        <img src="images/bag.png" alt="Sale Bag" class="sale-bag"/>
+                        <button class="sale-btn">order now!</button>
+                    </div>
+                    <img
+                            src="images/wine-bottle.png"
+                            alt="Wine Bottle"
+                            class="wine-bottle"
+                    />
+                </div>
+            </section>
+            <section class="section-3">
+                <div class="section-wrapper section-3-wrapper">
+                    <h1 class="section-3-heading">the best quality</h1>
+                    <img src="images/frame.png" alt="Grapes Frame" class="frame-img"/>
+                    <img src="images/grapes.png" alt="Grapes" class="grapes-img"/>
+                </div>
+            </section>
+            <section class="section-4">
+                <div class="section-wrapper section-4-wrapper">
+                    <div class="section-4-bg"></div>
+                    <h1 class="section-4-heading">Newly Released Wines</h1>
+                    <img
+                            src="images/section-4-bg.jpg"
+                            alt="New Wines"
+                            class="new-wines-img"
+                    />
+                </div>
+            </section>
+            <section class="section-5">
+                <div class="section-wrapper section-5-wrapper">
+                    <ul class="footer-list">
+                        <li>Contact</li>
+                        <li>NY</li>
+                        <li>1039 Stanley Avenue</li>
+                        <li>Open Daily</li>
+                        <li>By appointment only</li>
+                    </ul>
+
+                    <img src="images/footer-img.png" class="footer-img"/>
+                    <ul class="footer-list">
+                        <li>Connect</li>
+                        <li>PN: 516-448-2763</li>
+                        <li>MN: 631-742-8400</li>
+                        <li>example@winehouse.com</li>
+                        <li>Join our mailing list</li>
+                    </ul>
+
+                </div>
+            </section>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- Enhanced Menu Section -->
+<section class="menu1" id="menu">
+    <div class="menu-container1">
+        <!-- Category Filter -->
+        <div class="category-filter">
+            <h2 class="filter-title">Browse by Category</h2>
+            <div class="category-tabs">
+                <button class="category-tab active" data-category="all">
+                    <i class="fas fa-th-large"></i>
+                    <span>All Items</span>
+                    <span class="item-count" id="count-all">0</span>
+                </button>
+                <button class="category-tab" data-category="beverages">
+                    <i class="fas fa-coffee"></i>
+                    <span>Beverages</span>
+                    <span class="item-count" id="count-beverages">0</span>
+                </button>
+                <button class="category-tab" data-category="snacks">
+                    <i class="fas fa-cookie-bite"></i>
+                    <span>Snacks</span>
+                    <span class="item-count" id="count-snacks">0</span>
+                </button>
+                <button class="category-tab" data-category="fooditems">
+                    <i class="fas fa-utensils"></i>
+                    <span>Food Items</span>
+                    <span class="item-count" id="count-fooditems">0</span>
+                </button>
+                <button class="category-tab" data-category="addons">
+                    <i class="fas fa-plus-circle"></i>
+                    <span>Add-ons</span>
+                    <span class="item-count" id="count-addons">0</span>
+                </button>
+                <button class="category-tab" data-category="otheritems">
+                    <i class="fas fa-ellipsis-h"></i>
+                    <span>Others</span>
+                    <span class="item-count" id="count-otheritems">0</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menu Items Grid (empty; will be filled by JS) -->
+        <div class="menu-grid" id="menu-grid"></div>
+
+        <!-- Load More Button -->
+        <div class="load-more-section">
+            <button class="load-more-btn" id="load-more-btn">
+                <i class="fas fa-plus"></i>
+                <span>Load More Items</span>
+            </button>
+        </div>
+    </div>
+</section>
+
+
+<footer>
+    <div class="footer-grid">
+        <div>
+            <h4>Here to help</h4>
+            <ul>
+                <li><a href="#">Help & FAQs</a></li>
+                <li><a href="#">Delivery info</a></li>
+                <li><a href="#">Privacy & Cookies Policy</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4>About Tesco</h4>
+            <ul>
+                <li><a href="#">Tesco PLC</a></li>
+                <li><a href="#">Careers</a></li>
+                <li><a href="#">Contact us</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4>Useful links</h4>
+            <ul>
+                <li><a href="#">Product recall</a></li>
+                <li><a href="#">Store locator</a></li>
+                <li><a href="#">Help</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4>More from Tesco</h4>
+            <ul>
+                <li><a href="#">Groceries</a></li>
+                <li><a href="#">Clubcard</a></li>
+                <li><a href="#">Tesco Mobile</a></li>
+            </ul>
+        </div>
+    </div>
+    <p class="copyright">© Tesco.com 2025 All rights reserved</p>
+</footer>
+
+<script src="js/wine.js"></script>
+<script src="js/menu.js"></script>
+</body>
+</html>
+<style>
+
+
+</style>

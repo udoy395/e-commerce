@@ -1,0 +1,283 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background-color: #f7f8fa;
+    color: #222;
+}
+
+/* 🌟 Banner Container */
+.banner-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 24px;
+    padding: 50px 6%;
+}
+
+/* 🎴 Banner Card */
+.banner-card {
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.banner-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+/* 🖼 Image */
+.banner-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-bottom: 1px solid #eee;
+    transition: transform 0.5s ease;
+}
+
+.banner-card:hover img {
+    transform: scale(1.04);
+}
+
+/* 📝 Text Area */
+.banner-text {
+    padding: 20px 18px 25px 18px;
+    text-align: left;
+}
+
+.banner-text h2 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.banner-text p {
+    font-size: 0.95rem;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+/* 🔘 Button */
+.btn {
+    display: inline-block;
+    background: #0078d7;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background: #005fa3;
+}
+
+/* 🖤 Dark Card */
+.banner-card.dark {
+    background:white;
+    color: black;
+}
+
+.banner-card.dark p {
+    color: black;
+}
+
+.banner-card.dark .btn {
+    background: #f5c518;
+    color: #000;
+}
+
+.banner-card.dark .btn:hover {
+    background: #d8ad14;
+}
+
+/* 🌿 Soft Card */
+.banner-card.soft {
+    background: #f4f9f5;
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+    .banner-container {
+        padding: 30px 4%;
+    }
+    .banner-card img {
+        height: 200px;
+    }
+    .banner-text h2 {
+        font-size: 1.2rem;
+    }
+}
+
+
+/* 💥 Trending Section */
+.trending {
+    padding: 60px 5%;
+    background: #fff;
+    border-radius: 20px;
+    margin: 0 auto;
+    max-width: 1200px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.section-header h2 {
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+.btn-view {
+    background: #0078d7;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-view:hover {
+    background: #005fa3;
+}
+
+/* 🛍 Product Row */
+.product-row {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.product-container {
+    display: flex;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    gap: 20px;
+    padding: 10px;
+}
+
+.product-card {
+    flex-shrink: 0;
+    background: #fff;
+    border-radius: 12px;
+    width: 230px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+}
+
+.product-image img {
+    width: 100%;
+    border-radius: 12px 12px 0 0;
+    object-fit: cover;
+    height: 180px;
+}
+
+.product-info {
+    padding: 15px;
+}
+
+.product-info h4 {
+    font-size: 1rem;
+    margin-bottom: 8px;
+}
+
+.product-info p {
+    margin: 4px 0;
+    font-size: 0.9rem;
+}
+
+.product-info .price {
+    color: #0078d7;
+    font-weight: 600;
+}
+
+.add-btn {
+    margin-top: 10px;
+    background: #0078d7;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+    font-weight: 500;
+    transition: background 0.3s;
+}
+
+.add-btn:hover {
+    background: #005fa3;
+}
+
+/* ➡️ Arrows */
+.arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 28px;
+    cursor: pointer;
+    background: rgba(255,255,255,0.9);
+    border-radius: 50%;
+    padding: 8px 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: background 0.3s;
+}
+
+.arrow:hover {
+    background: #0078d7;
+    color: #fff;
+}
+
+.arrow.left { left: -20px; }
+.arrow.right { right: -20px; }
+
+/* 🧭 Responsive Design */
+@media (max-width: 992px) {
+    .banner-container {
+        flex-direction: column;
+    }
+
+    .banner img {
+        height: 220px;
+    }
+
+    .product-container {
+        gap: 15px;
+    }
+}
+.inspiration-section {
+    background: linear-gradient(to right, #ffffff, #f7f7f7);
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.inspiration-title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 15px;
+    text-transform: capitalize;
+    letter-spacing: 0.5px;
+}
+
+.inspiration-subtitle {
+    font-size: 1.1rem;
+    color: #555;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+

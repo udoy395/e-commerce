@@ -1,0 +1,348 @@
+/* General Reset */
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden; /* Prevents horizontal shift */
+    font-family: "Poppins", sans-serif;
+    background-color: #fafafa;
+    color: #222;
+}
+
+.page-container {
+    display: flex;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 230px;
+    background: #fff;
+    border-right: 1px solid #e1e1e1;
+    padding: 30px 20px;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+}
+
+.sidebar h3 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 25px;
+}
+
+.sidebar li {
+    margin: 8px 0;
+}
+
+.sidebar a {
+    color: #444;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    color: #0078d7;
+    font-weight: 500;
+}
+
+/* Content Area */
+.content-container {
+    flex: 1;
+    padding: 40px;
+    box-sizing: border-box;
+    max-width: 100%;
+}
+
+.section-title {
+    font-size: 26px;
+    font-weight: 600;
+    margin: 20px 0;
+}
+
+/* Tabs and Controls */
+.filter-tabs {
+    display: flex;
+    gap: 25px;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 15px;
+}
+
+.tab {
+    padding: 5px 0;
+    color: #888;
+    position: relative;
+    font-weight: 500;
+}
+
+.tab.active {
+    color: #0078d7;
+}
+
+.tab.active::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #0078d7;
+}
+
+/* Utility Controls - Professional Style */
+.utility-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 25px 0 35px;
+    padding: 10px 20px;
+    background: #fff;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+}
+
+/* Options Link */
+.control-link {
+    color: #0078d7;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 15px;
+    letter-spacing: 0.3px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.3s ease;
+}
+
+.control-link::before {
+    content: "⚙️";
+    font-size: 16px;
+    display: inline-block;
+}
+
+.control-link:hover {
+    color: #005fa3;
+    transform: translateY(-2px);
+}
+
+/* Filter Button */
+.control-btn {
+    border: 1px solid #0078d7;
+    background: #0078d7;
+    color: #fff;
+    padding: 8px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 0.2px;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 6px rgba(0,120,215,0.2);
+}
+
+.control-btn:hover {
+    background: #005fa3;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,120,215,0.3);
+}
+
+/* Product Section */
+.product-section {
+    position: relative;
+    margin-top: 40px;
+    background: #f8f9fb;
+    padding: 40px 0;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    overflow: hidden;
+}
+
+/* Product Grid */
+.product-grid {
+    display: flex;
+    gap: 25px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding: 10px 20px 20px;
+    scrollbar-width: none;
+    margin: 0;
+}
+.product-grid::-webkit-scrollbar {
+    display: none;
+}
+
+/* Product Card */
+.product-card {
+    flex: 0 0 250px;
+    background: #fff;
+    border-radius: 14px;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+    position: relative;
+}
+.product-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* Badge */
+.badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: #0078d7;
+    color: #fff;
+    padding: 3px 10px;
+    font-size: 12px;
+    font-weight: 500;
+    border-radius: 5px;
+}
+
+/* Product Image */
+.product-img {
+    width: 100%;
+    height: 220px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+/* Info Section */
+.product-info {
+    margin-top: 12px;
+}
+.product-brand {
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 4px;
+}
+.product-name {
+    font-size: 15px;
+    font-weight: 600;
+    color: #333;
+    line-height: 1.3;
+}
+
+/* Footer Section */
+.product-footer {
+    margin-top: 10px;
+}
+.product-price {
+    color: #0078d7;
+    font-weight: 700;
+    font-size: 16px;
+}
+.delivery {
+    font-size: 12px;
+    color: #666;
+    margin-top: 4px;
+}
+.options-btn {
+    display: inline-block;
+    margin-top: 8px;
+    border: 1px solid #0078d7;
+    color: #0078d7;
+    padding: 6px 14px;
+    border-radius: 25px;
+    font-size: 13px;
+    transition: 0.3s;
+    text-decoration: none;
+}
+.options-btn:hover {
+    background: #0078d7;
+    color: #fff;
+}
+
+/* Arrows - Positioned Over Product Grid */
+.side-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.9);
+    border: none;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    font-size: 22px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    z-index: 10;
+}
+
+/* Hover effect */
+.side-arrow:hover {
+    background: #0078d7;
+    color: #fff;
+    transform: translateY(-50%) scale(1.1);
+}
+
+/* Left and right positions */
+.side-arrow.left {
+    left: 15px;
+}
+
+.side-arrow.right {
+    right: 15px;
+}
+
+/* Style Section */
+.style-section {
+    position: relative;
+    margin-top: 50px;
+}
+
+.style-cards-container {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding: 10px 20px 20px;
+    margin: 0;
+}
+.style-cards-container::-webkit-scrollbar {
+    display: none;
+}
+
+.style-card {
+    position: relative;
+    flex: 0 0 400px;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.style-img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.style-info {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    color: #fff;
+}
+
+.style-shop-btn {
+    background: #0078d7;
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.style-shop-btn:hover {
+    background: #005fa3;
+}

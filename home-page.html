@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tesco | Online Shopping</title>
+    <link rel="stylesheet" href="css/homepage-one.css">
+    <link rel="stylesheet" href="css/homepage-four.css">
+    <link rel="stylesheet" href="css/homepage-two.css">
+    <link rel="stylesheet" href="css/homepage-three.css">
+    <link rel="stylesheet" href="css/homepage-five.css">
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    >
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+<!-- Header Utility Bar -->
+<div class="header-utility-bar">
+    <div class="utility-links">
+        <a href="#">Tesco Bank</a>
+        <a href="#">Tesco Mobile</a>
+        <a href="#">Delivery Saver</a>
+        <a href="#">Store Locator</a>
+        <a href="#">Help</a>
+        <a href="#">Feedback</a>
+    </div>
+</div>
+
+<!-- Main Header -->
+<header class="header">
+    <div class="header-main">
+        <div class="logo">
+            <img src="images/logo.png" alt="Tesco Logo">
+        </div>
+
+        <div class="search-container">
+            <input type="text" placeholder="Search" class="search-bar-input">
+            <button class="search-button"><i class="fas fa-search"></i></button>
+        </div>
+
+        <div class="auth-buttons">
+            <div id="guest-actions">
+                <a href="login-page.html" class="btn sign-in">Sign in</a>
+                <a href="/admin/login" class="btn admin-portal"><i class="fas fa-user-shield"></i> Admin</a>
+                <a href="registrationPage.html" class="btn register">Register</a>
+            </div>
+            <div id="user-actions" class="user-actions" hidden>
+                <a href="/account" class="btn account-link"><i class="fas fa-user"></i> <span id="logged-user-id">User</span></a>
+                <form action="/logout" method="post" class="logout-form">
+                    <button type="submit" class="btn sign-out">Sign out</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="navbar-links">
+            <a href="home-page.html">Home Page</a>
+            <a href="colthTwo.html">Cloth</a>
+            <a href="tea-index.html">Tea</a>
+            <a href="coffe.html">Coffee</a>
+            <a href="drink.html">Recipes</a>
+            <a href="wine.html">Wine</a>
+            <a href="grocery.html">Grocery</a>
+        </div>
+    </nav>
+</header>
+
+
+<!-- Categories Section -->
+<!-- Categories Section -->
+<section class="categories-wrapper">
+    <div class="scroll-arrow left-arrow">
+        <i class="fas fa-chevron-left"></i>
+    </div>
+
+    <div class="categories" id="categoryContainer">
+        <div class="category">
+            <img src="images/b-2.jpeg" alt="Groceries">
+            <p>Groceries & Essentials</p>
+        </div>
+        <div class="category yellow-circle">
+            <img src="images/super.avif" alt="Special Offers">
+            <p>Special Offers</p>
+        </div>
+        <div class="category light-circle">
+            <img src="images/toy.avif" alt="Marketplace">
+            <p>Tesco Marketplace</p>
+        </div>
+        <div class="category black-circle">
+            <img src="images/snacks.webp" alt="Clothing">
+            <p>Clothing & Accessories</p>
+        </div>
+        <div class="category light-circle">
+            <img src="images/pets.avif" alt="Halloween">
+            <p>Halloween</p>
+        </div>
+        <div class="category light-circle">
+            <img src="images/parties.avif" alt="Fresh Food">
+            <p>Fresh Food</p>
+        </div>
+        <div class="category light-circle">
+            <img src="images/health.avif" alt="Bakery">
+            <p>Bakery</p>
+        </div>
+        <div class="category light-circle">
+            <img src="images/food-2.webp" alt="Frozen Food">
+            <p>Frozen Food</p>
+        </div>
+        <div class="category light-circle">
+            <img src="images/electronic.avif" alt="Treats">
+            <p>Treats</p>
+        </div>
+        <div class="category light-circle">
+            <img src="images/electronic.avif" alt="Treats">
+            <p>Treats</p>
+        </div>
+        <div class="category light-circle">
+            <img src="images/electronic.avif" alt="Treats">
+            <p>Treats</p>
+        </div>
+        <div class="category light-circle">
+            <img src="images/electronic.avif" alt="Treats">
+            <p>Treats</p>
+        </div>
+    </div>
+
+    <div class="scroll-arrow right-arrow">
+        <i class="fas fa-chevron-right"></i>
+    </div>
+</section>
+
+<!-- What's New Section -->
+<section class="new-items">
+    <h2>What's new this week</h2>
+    <div class="item-grid">
+        <div class="item item-halloween">
+            <img src="images/food-2.webp" alt="House of Halloween">
+            <div class="item-content">
+                <h3>House of Halloween</h3>
+                <p>All you need to get in the spirit this Halloween. Just add to casket.</p>
+                <a href="#" class="btn-link">Explore Halloween <i class="fas fa-chevron-right"></i></a>
+            </div>
+        </div>
+        <div class="item item-sweets">
+            <img src="images/household.avif" alt="Wicked sweets and treats">
+            <div class="item-content">
+                <h3>Wicked sweets and treats</h3>
+                <p>Hosting a Halloween party? We’ve got you all you need for a fright night in.</p>
+                <a href="#" class="btn-link">Sweets and treats <i class="fas fa-chevron-right"></i></a>
+            </div>
+        </div>
+        <div class="item item-clubcard">
+            <img src="images/health.avif" alt="25% off clothing">
+            <div class="clubcard-badge">
+                <span>25% off</span>
+                <span>Clubcard Prices</span>
+                <span class="badge-logo">F&F</span>
+            </div>
+            <div class="item-content">
+                <h3>25% off kids’ and baby clothing</h3>
+                <p>From fa-boo-lous costumes to cosy autumn layers, save with your Clubcard‡</p>
+                <a href="#" class="btn-link">Shop F&F <i class="fas fa-chevron-right"></i></a>
+            </div>
+        </div>
+ 
+    </div>
+</section>
+<section>
+
+    <!-- 🎄 Title Section -->
+    <section class="celebrate-section text-center py-5">
+        <h2>It’s Time to Celebrate</h2>
+        <p class="subtitle">Discover amazing festive deals and exclusive offers</p>
+    </section>
+
+    <!-- 🏷️ Banner Section -->
+    <section class="container mb-5">
+        <div class="row g-4">
+            <div class="col-md-3 col-sm-6">
+                <div class="banner-card shadow-sm">
+                    <img src="images/331.webp" alt="Festive deals">
+                    <div class="banner-content p-3">
+                        <h6>Festive deals</h6>
+                        <a href="#" class="shop-link">Shop now →</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6">
+                <div class="banner-card shadow-sm">
+                    <img src="images/332.avif" alt="Winter picks">
+                    <div class="banner-content p-3">
+                        <h6>Winter picks</h6>
+                        <a href="#" class="shop-link">Shop now →</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6">
+                <div class="banner-card shadow-sm">
+                    <img src="images/333.avif" alt="Family essentials">
+                    <div class="banner-content p-3">
+                        <h6>Family essentials</h6>
+                        <a href="#" class="shop-link">Shop now →</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6">
+                <div class="banner-card shadow-sm">
+                    <img src="images/556.jpeg" alt="Top savings">
+                    <div class="banner-content p-3">
+                        <h6>Top savings</h6>
+                        <a href="#" class="shop-link">Shop now →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🛒 Offer Section -->
+    <section class="offers-container position-relative my-5">
+        <!-- 🌟 Header -->
+        <div class="offers-header text-center mb-4">
+            <h2>Popular offers ending soon</h2>
+            <p>Don't miss the chance to shop our trusted sellers</p>
+        </div>
+        <!-- Left Arrow -->
+        <div class="scroll-arrow left-arrow" onclick="scrollOffers(-350)">
+            <i class="fas fa-chevron-left"></i>
+        </div>
+
+        <!-- Right Arrow -->
+        <div class="scroll-arrow right-arrow" onclick="scrollOffers(350)">
+            <i class="fas fa-chevron-right"></i>
+        </div>
+
+        <!-- Scrollable row -->
+        <div id="offersRow" class="offers-row d-flex overflow-auto">
+            <div class="offer-card flex-shrink-0">
+                <img src="images/661.webp" alt="Offer Image" class="offer-img">
+                <div class="offer-details">
+                    <h6 class="offer-title">Fresh produce combo</h6>
+                    <div class="price-info">
+                        <span class="price-old">Was £8.99</span>
+                        <span class="price-new">Now £5.99</span>
+                    </div>
+                    <p class="offer-valid">Valid until 30 Nov</p>
+                    <button class="btn btn-primary btn-add w-100">Add to Basket</button>
+                </div>
+            </div>
+            <div class="offer-card flex-shrink-0">
+                <img src="images/662.avif" alt="Offer Image" class="offer-img">
+                <div class="offer-details">
+                    <h6 class="offer-title">Household bundle</h6>
+                    <div class="price-info">
+                        <span class="price-old">Was £12.00</span>
+                        <span class="price-new">Now £8.50</span>
+                    </div>
+                    <p class="offer-valid">Valid until 01 Dec</p>
+                    <button class="btn btn-primary btn-add w-100">Add to Basket</button>
+                </div>
+            </div>
+            <div class="offer-card flex-shrink-0">
+                <img src="images/663.webp" alt="Offer Image" class="offer-img">
+                <div class="offer-details">
+                    <h6 class="offer-title">Bakery favorites</h6>
+                    <div class="price-info">
+                        <span class="price-old">Was £6.50</span>
+                        <span class="price-new">Now £4.20</span>
+                    </div>
+                    <p class="offer-valid">Valid until 03 Dec</p>
+                    <button class="btn btn-primary btn-add w-100">Add to Basket</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- 🏷️ Header Section -->
+    <!-- 🌟 Banner Section -->
+    <section class="inspiration-section">
+        <div class="container">
+            <h2 class="inspiration-title">Inspiration from sellers' big brands</h2>
+            <p class="inspiration-subtitle">Explore the most-loved picks from our trusted sellers and discover what’s trending now.</p>
+        </div>
+    </section>
+
+    <section class="banner-container">
+
+        <div class="banner-card dark">
+            <img src="images/331.webp" alt="Tesco Marketplace">
+            <div class="banner-overlay"></div>
+            <div class="banner-text">
+                <h2>New seller savings</h2>
+                <p>Check out the hottest deals and new trends direct from Tesco sellers.</p>
+                <a href="#" class="btn">Find out more</a>
+            </div>
+        </div>
+
+        <div class="banner-card dark">
+            <img src="images/332.avif" alt="Tesco Marketplace">
+            <div class="banner-overlay"></div>
+            <div class="banner-text">
+                <h2>Black Fri-yay.</h2>
+                <p>From 12 November, enjoy great deals across tech, pets and more.</p>
+                <a href="#" class="btn">Shop Black Friday</a>
+            </div>
+        </div>
+
+        <div class="banner-card soft dark">
+            <img src="images/333.avif" alt="Tesco Marketplace">
+            <div class="banner-overlay"></div>
+            <div class="banner-text">
+                <h2>Up to 20% off pet care</h2>
+                <p>Pick up essentials, toys and more for furry family members.</p>
+                <a href="#" class="btn">Shop pet care</a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- 💥 Trending Section -->
+    <section class="trending">
+        <div class="section-header">
+            <h2>Trending now</h2>
+            <button class="btn-view">View all</button>
+        </div>
+
+        <div class="product-row" id="productRow">
+            <div class="arrow left" onclick="scrollLeft()">&#10094;</div>
+
+            <div class="product-container" id="productContainer">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/881.webp" alt="Organic apples">
+                    </div>
+                    <div class="product-info">
+                        <h4>Organic apples</h4>
+                        <p><del>Was £3.49</del></p>
+                        <p class="price">Now £2.80</p>
+                        <p class="offer-valid">Offer valid until 29 Nov</p>
+                        <form action="/cart/add" method="post">
+                            <input type="hidden" name="product_name" value="Organic apples">
+                            <input type="hidden" name="price" value="2.80">
+                            <button class="add-btn" type="submit">Add to Cart</button>
+                        </form>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/882.avif" alt="Tesco milk pack">
+                    </div>
+                    <div class="product-info">
+                        <h4>Tesco milk pack</h4>
+                        <p><del>Was £2.20</del></p>
+                        <p class="price">Now £1.85</p>
+                        <p class="offer-valid">Offer valid until 02 Dec</p>
+                        <form action="/cart/add" method="post">
+                            <input type="hidden" name="product_name" value="Tesco milk pack">
+                            <input type="hidden" name="price" value="1.85">
+                            <button class="add-btn" type="submit">Add to Cart</button>
+                        </form>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/883.webp" alt="Family cereal">
+                    </div>
+                    <div class="product-info">
+                        <h4>Family cereal</h4>
+                        <p><del>Was £4.10</del></p>
+                        <p class="price">Now £3.25</p>
+                        <p class="offer-valid">Offer valid until 05 Dec</p>
+                        <form action="/cart/add" method="post">
+                            <input type="hidden" name="product_name" value="Family cereal">
+                            <input type="hidden" name="price" value="3.25">
+                            <button class="add-btn" type="submit">Add to Cart</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <div class="arrow right" onclick="scrollRight()">&#10095;</div>
+        </div>
+    </section>
+
+</section>
+<section class="section">
+    <h2>Ways to shop and save</h2>
+    <div class="card-grid">
+        <div class="card">
+            <img src="images/556.jpeg" alt="Buy the Apple iPhone 17 Pro Max">
+            <div class="card-content">
+                <h3>Buy the Apple iPhone 17 Pro Max</h3>
+                <p>Get the latest iPhone for less at Tesco Mobile</p>
+                <a href="#">Shop now →</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="images/557.avif" alt="All the latest from Clubcard">
+            <div class="card-content">
+                <h3>All the latest from Clubcard</h3>
+                <p>Don’t miss our money-saving offers, exciting competitions and latest news</p>
+                <a href="#">Shop now →</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="images/558.avif" alt="Win £1,000 worth of Clubcard points">
+            <div class="card-content">
+                <h3>Win £1,000 worth of Clubcard points</h3>
+                <p>Enter this month’s giveaway and be in with a chance to win big</p>
+                <a href="#">Shop now →</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Discover more from Tesco</h2>
+    <div class="card-grid">
+        <div class="card">
+            <img src="images/661.webp" alt="Take a peek at the October mag">
+            <div class="card-content">
+                <h3>Take a peek at the October mag</h3>
+                <p>Freshly-baked ideas for harvest meals, autumn dishes and more</p>
+                <a href="#">Find out more →</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="images/662.avif" alt="Save on deliveries and Click+Collect">
+            <div class="card-content">
+                <h3>Save on deliveries and Click+Collect</h3>
+                <p>You could save £15 on delivery and collection charges every month</p>
+                <a href="#">Find out more →</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="images/663.webp" alt="Cook once, eat twice">
+            <div class="card-content">
+                <h3>Cook once, eat twice</h3>
+                <p>Make a fresh-prep supper with great batch-cooking ideas</p>
+                <a href="#">Find out more →</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="brand-section">
+    <h2>Shop by brand</h2>
+    <div class="brand-container">
+<!--        <button class="arrow left-arrow">&#10094;</button>-->
+        <div class="brand-list" id="brandList">
+            <img src="images/881.webp" alt="Brand 1">
+            <img src="images/882.avif" alt="Brand 2">
+            <img src="images/883.webp" alt="Brand 3">
+            <img src="images/884.avif" alt="Brand 4">
+            <img src="images/886.avif" alt="Brand 5">
+            <img src="images/887avif.avif" alt="Brand 6">
+            <img src="images/883.webp" alt="Brand 7">
+            <img src="images/884.avif" alt="Brand 8">
+            <img src="images/886.avif" alt="Brand 9">
+            <img src="images/887avif.avif" alt="Brand 10">
+        </div>
+<!--        <button class="arrow right-arrow">&#10095;</button>-->
+    </div>
+</section>
+<!-- Footer -->
+<footer>
+    <div class="footer-grid">
+        <div>
+            <h4>Here to help</h4>
+            <ul>
+                <li><a href="#">Help & FAQs</a></li>
+                <li><a href="#">Delivery info</a></li>
+                <li><a href="#">Privacy & Cookies Policy</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4>About Tesco</h4>
+            <ul>
+                <li><a href="#">Tesco PLC</a></li>
+                <li><a href="#">Careers</a></li>
+                <li><a href="#">Contact us</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4>Useful links</h4>
+            <ul>
+                <li><a href="#">Product recall</a></li>
+                <li><a href="#">Store locator</a></li>
+                <li><a href="#">Help</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4>More from Tesco</h4>
+            <ul>
+                <li><a href="#">Groceries</a></li>
+                <li><a href="#">Clubcard</a></li>
+                <li><a href="#">Tesco Mobile</a></li>
+            </ul>
+        </div>
+    </div>
+    <p class="copyright">© Tesco.com 2025 All rights reserved</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Scroll Functionality -->
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const container = document.getElementById('categoryContainer');
+        const leftArrow = document.querySelector('.left-arrow');
+        const rightArrow = document.querySelector('.right-arrow');
+        const categories = document.querySelectorAll('.category');
+
+        // Get full width of one category including margin
+        const categoryStyle = getComputedStyle(categories[0]);
+        const categoryWidth = categories[0].offsetWidth + parseInt(categoryStyle.marginRight);
+
+        leftArrow.addEventListener('click', () => {
+            container.scrollBy({ left: -categoryWidth, behavior: 'smooth' });
+        });
+
+        rightArrow.addEventListener('click', () => {
+            container.scrollBy({ left: categoryWidth, behavior: 'smooth' });
+        });
+    });
+</script>
+<script>
+    function scrollOffers(distance) {
+        const container = document.getElementById("offersRow");
+        container.scrollBy({ left: distance, behavior: "smooth" });
+    }
+</script>
+
+<script>
+    function scrollLeft() {
+        document.getElementById("productContainer").scrollBy({ left: -250, behavior: 'smooth' });
+    }
+
+    function scrollRight() {
+        document.getElementById("productContainer").scrollBy({ left: 250, behavior: 'smooth' });
+    }
+
+</script>
+<script>
+    const brandList = document.getElementById('brandList');
+    const leftArrow = document.querySelector('.left-arrow');
+    const rightArrow = document.querySelector('.right-arrow');
+
+    const firstImage = brandList.querySelector('img');
+    const gap = 40; // same as your CSS gap
+    const scrollAmount = firstImage.offsetWidth + gap;
+
+    leftArrow.addEventListener('click', () => {
+        brandList.scrollLeft -= scrollAmount;
+    });
+
+    rightArrow.addEventListener('click', () => {
+        brandList.scrollLeft += scrollAmount;
+    });
+</script>
+<script>
+    (function () {
+        const guestActions = document.getElementById('guest-actions');
+        const userActions = document.getElementById('user-actions');
+        const userIdEl = document.getElementById('logged-user-id');
+        if (!guestActions || !userActions || !userIdEl) return;
+
+        fetch('/api/session', { credentials: 'same-origin' })
+            .then((res) => (res.ok ? res.json() : Promise.reject()))
+            .then((data) => {
+                if (data.logged_in) {
+                    guestActions.hidden = true;
+                    userActions.hidden = false;
+                    userIdEl.textContent = data.user_id || 'User';
+                } else {
+                    guestActions.hidden = false;
+                    userActions.hidden = true;
+                }
+            })
+            .catch(() => {
+                guestActions.hidden = false;
+                userActions.hidden = true;
+            });
+    })();
+</script>
+
+
+
+</body>
+</html>
